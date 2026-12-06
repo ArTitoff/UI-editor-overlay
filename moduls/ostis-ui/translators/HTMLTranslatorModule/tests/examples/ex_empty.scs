@@ -1,0 +1,4 @@
+ex_empty
+<- concept_ui_interface;;
+
+ex_empty => nrel_ui_id: [ex_empty];;

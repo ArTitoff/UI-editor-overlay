@@ -1,0 +1,36 @@
+ex_flat
+<- concept_ui_interface;;
+
+ex_flat => nrel_ui_id: [ex_flat];;
+ex_flat => nrel_ui_has_component: ex_flat_text;;
+ex_flat => nrel_ui_contains: ex_flat_text;;
+
+ex_flat_text
+<- concept_ui_text;;
+
+ex_flat_text => nrel_ui_id: [ex_flat_text];;
+
+ex_flat_text_x
+<- concept_ui_x;
+=> nrel_ui_value: [10];
+-> ex_flat_text;;
+
+ex_flat_text_y
+<- concept_ui_y;
+=> nrel_ui_value: [10];
+-> ex_flat_text;;
+
+ex_flat_text_width
+<- concept_ui_width;
+=> nrel_ui_value: [300];
+-> ex_flat_text;;
+
+ex_flat_text_height
+<- concept_ui_height;
+=> nrel_ui_value: [40];
+-> ex_flat_text;;
+
+ex_flat_text_text_value
+<- concept_ui_text_value;
+=> nrel_ui_value: [Flat interface];
+-> ex_flat_text;;

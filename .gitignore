@@ -1,0 +1,34 @@
+# Сборка C++ / sc-machine
+build/
+**/build/
+CMakeUserPresets.json
+*.so
+*.o
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / редактор
+node_modules/
+dist/
+*.tsbuildinfo
+
+# База знаний и журналы
+kb.bin
+kb/
+logs/
+*.log
+
+# LaTeX
+*.aux
+*.out
+*.toc
+*.pdf
+*.synctex.gz
+
+# Разное
+.DS_Store
