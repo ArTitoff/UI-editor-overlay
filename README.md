@@ -33,9 +33,9 @@
 
 # Установка и запуск
 
-## 1. Что находится в архиве
+## 1. Что находится в проекте
 
-Архив является **наложением (moduls) на три исходных репозитория**, а не самостоятельным дистрибутивом OSTIS. В нём находятся полные версии всех изменённых и новых файлов. Исходные репозитории нужны потому, что в наложение не копировались неизменённые файлы, sc-machine, sc-web и внешние зависимости.
+Проект является **наложением (moduls) на три исходных репозитория**, а не самостоятельным дистрибутивом OSTIS. В нём находятся полные версии всех изменённых и новых файлов. Исходные репозитории нужны потому, что в наложение не копировались неизменённые файлы, sc-machine, sc-web и внешние зависимости.
 
 ```text
 moduls/
@@ -104,10 +104,11 @@ git -C ostis-ui-editor checkout 6fbb2e642d18872cc5b3c2dea706d43d813408a6
 git clone https://github.com/Glentas/ostis-ui.git
 git -C ostis-ui checkout cff70b12aeed6db6ecf46e50f34adfa61a942518
 ```
-
+Более подробно про установку [ostis-example-app](https://github.com/ostis-apps/ostis-example-app) (sc-machine). (**ВАЖНО! Используйте Native Installation**)
+и [ostis-ui feature SC_to_HTML](https://github.com/Glentas/ostis-ui/tree/feature/SC_to_HTML)
 ## 3. Куда копировать файлы
 
-Распакуйте архив. Из каталога, в котором находится `moduls`, выполните, подставив свои пути:
+Из каталога, в котором находится `moduls`, выполните, подставив свои пути:
 
 ```bash
 cp -a moduls/ostis-example-app/. /путь/к/ostis-example-app/
@@ -115,7 +116,7 @@ cp -a moduls/ostis-ui-editor/. /путь/к/ostis-ui-editor/
 cp -a moduls/ostis-ui/. /путь/к/ostis-ui/
 ```
 
-Например, если все репозитории и распакованный архив лежат в одном каталоге:
+Например, если все репозитории и распакованный проект лежат в одном каталоге:
 
 ```bash
 cp -a moduls/ostis-example-app/. ../ostis-example-app/
@@ -217,7 +218,7 @@ ctest --test-dir build/Debug --output-on-failure
 
 Исполняемый файл тестов также должен находиться в `build/Debug/bin/ostis-ui-html-translator-agent-test`.
 
-В среде подготовки архива модуль собран, все **7 GoogleTest пройдены**, включая `AutoRepresentationTest` и регрессионные тесты generated runtime. `TranslateUi` дополнительно проверяет плоский интерфейс без связей `contains` и пустую модель; `FinishesInvalidModelWithError` подтверждает завершение ошибочной модели через `action_finished_with_error`. Локально использовался GCC 12 с временной header-only совместимостью для `<format>` только в тестовой копии. В передаваемых исходниках этой совместимости нет; на вашей машине нужен GCC 13+ или другой компилятор с полным C++20 `<format>`.
+В среде подготовки проекта модуль собран, все **7 GoogleTest пройдены**, включая `AutoRepresentationTest` и регрессионные тесты generated runtime. `TranslateUi` дополнительно проверяет плоский интерфейс без связей `contains` и пустую модель; `FinishesInvalidModelWithError` подтверждает завершение ошибочной модели через `action_finished_with_error`. Локально использовался GCC 12 с временной header-only совместимостью для `<format>` только в тестовой копии. В передаваемых исходниках этой совместимости нет; на вашей машине нужен GCC 13+ или другой компилятор с полным C++20 `<format>`.
 
 ## 7. Сборка базы знаний
 
