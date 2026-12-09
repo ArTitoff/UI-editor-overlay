@@ -35,10 +35,10 @@
 
 ## 1. Что находится в архиве
 
-Архив является **наложением (overlay) на три исходных репозитория**, а не самостоятельным дистрибутивом OSTIS. В нём находятся полные версии всех изменённых и новых файлов. Исходные репозитории нужны потому, что в наложение не копировались неизменённые файлы, sc-machine, sc-web и внешние зависимости.
+Архив является **наложением (moduls) на три исходных репозитория**, а не самостоятельным дистрибутивом OSTIS. В нём находятся полные версии всех изменённых и новых файлов. Исходные репозитории нужны потому, что в наложение не копировались неизменённые файлы, sc-machine, sc-web и внешние зависимости.
 
 ```text
-overlay/
+moduls/
 ├── ostis-example-app/
 │   ├── knowledge-base/
 │   │   ├── ui_editor_model/abstract_ui_model.scs
@@ -107,20 +107,20 @@ git -C ostis-ui checkout cff70b12aeed6db6ecf46e50f34adfa61a942518
 
 ## 3. Куда копировать файлы
 
-Распакуйте архив. Из каталога, в котором находится `overlay`, выполните, подставив свои пути:
+Распакуйте архив. Из каталога, в котором находится `moduls`, выполните, подставив свои пути:
 
 ```bash
-cp -a overlay/ostis-example-app/. /путь/к/ostis-example-app/
-cp -a overlay/ostis-ui-editor/. /путь/к/ostis-ui-editor/
-cp -a overlay/ostis-ui/. /путь/к/ostis-ui/
+cp -a moduls/ostis-example-app/. /путь/к/ostis-example-app/
+cp -a moduls/ostis-ui-editor/. /путь/к/ostis-ui-editor/
+cp -a moduls/ostis-ui/. /путь/к/ostis-ui/
 ```
 
 Например, если все репозитории и распакованный архив лежат в одном каталоге:
 
 ```bash
-cp -a overlay/ostis-example-app/. ../ostis-example-app/
-cp -a overlay/ostis-ui-editor/. ../ostis-ui-editor/
-cp -a overlay/ostis-ui/. ../ostis-ui/
+cp -a moduls/ostis-example-app/. ../ostis-example-app/
+cp -a moduls/ostis-ui-editor/. ../ostis-ui-editor/
+cp -a moduls/ostis-ui/. ../ostis-ui/
 ```
 
 В результате:
